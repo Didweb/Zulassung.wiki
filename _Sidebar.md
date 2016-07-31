@@ -1,5 +1,5 @@
-Wiki Español
+[Wiki Español](https://github.com/Didweb/Zulassung/wiki/Principal-Espa%C3%B1ol)
 
-Wiki English
+[Wiki Deutch](https://github.com/Didweb/Zulassung/wiki/Hauptseite-Deutch)
 
-Wiki Deutchland
+[Wiki English](https://github.com/Didweb/Zulassung/wiki/Home-English)
