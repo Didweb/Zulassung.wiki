@@ -1,5 +1,5 @@
 ## Estructura de directorios
-* _file_ **__init__** : Archivo de creación de módulo.
+* _file_ **\__init__** : Archivo de creación de módulo.
 * _file_ **README.md** : Archivo de presentación del módulo.
 * _file_ **.gitignore** : Archivo para controlar los archivos que se han de replicar en el repositorio.
 * _dir_ **docs**: con información y documentación relacionada con la creación y planificación del módulo.
