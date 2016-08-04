@@ -39,9 +39,10 @@ _Opciones_ :
 
 
 
-SITUACIONES |  **ROLE_ADMIN** | **NONE** | **VISIT_REG**
+Situaciones / Permisos |  **ROLE_ADMIN** | **NONE** | **VISIT_REG**
 ---|---|---|---
-_Registrar Nuevos usuarios_ | Solo Usuario Admin | Todos |  Todos |
-_Modificar Rol_ | Los de todos | No | No |
-_Modificar Nombre_ | Los de todos | El propio | El propio |
+_Registrar Nuevos usuarios_ | User ADMIN: **Sí** / Resto: **No** | User ADMIN: **Sí** / Resto: **Sí** |  User ADMIN: **Sí** / Resto: **Sí** |
+_Modificar Rol_ | User ADMIN: **Sí** / Resto: **No** | User ADMIN: **Sí** / Resto: **No** | User ADMIN: **Sí** / Resto: **No** |
+_Modificar Nombre_ | User ADMIN: **Todos** / Resto: **El Propio** | User ADMIN: **Todos** / Resto: **El Propio** | User ADMIN: **Todos** / Resto: **El Propio** |
+_Eliminar Usuarios_ | User ADMIN: **Todos, el propio No** / Resto: **El Propio, otros No** | User ADMIN: **Todos, el propio No** / Resto: **Todos** | User ADMIN: **Todos, el propio No** / Resto: **El Propio, otros No** 
 
