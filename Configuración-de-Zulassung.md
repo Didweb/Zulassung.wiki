@@ -36,8 +36,12 @@ _Opciones_ :
         - Registrar nueb
      NONE : No existe restricción y todos se pueden modificar los datos.
      VISIT_REG : Con esta opción se mantiene la restricción de ROLE_ADMIN, pero cualquier usuario no registrado se puede registrar y crear un usuario. Se asigna por defecto el ROLE_USER, solamente un ROLE_ADMIN puede cambiar el rol de un usuario. 
----------------------------------------------------------------------------------------
-|                                |      **ROLE_ADMIN**   |  **NONE**  | **VISIT_REG** |
- --------------------------------------------------------------------------------------
-| _Registrar Nuevos usuarios_    |   Solo Usuario Admin  |    Todos   |    Todos      |
+
+
+
+SITUACIONES |  **ROLE_ADMIN** | **NONE** | **VISIT_REG**
+---|---|---|---
+_Registrar Nuevos usuarios_ | Solo Usuario Admin | Todos |  Todos |
+_Modificar Rol_ | Los de todos | No | No |
+_Modificar Nombre_ | Los de todos | El propio | El propio |
 
