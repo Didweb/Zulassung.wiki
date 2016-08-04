@@ -1,3 +1,11 @@
 Los principales métodos para utilizar el módulo.
 
-**LoginUser(name,password)** : Para loguearse en el sistema. Necesita el _name_ ( Nombre de usuario ) y _password_ ( Password )
+**LoginUser** : Para loguearse en el sistema. 
+
+  `LoginUser(name,password) `
+
+    Necesita 2 parámetros. 
+
+    **_name_** : Nombre de usuario.
+
+    **_password_** : El Password de acceso.
