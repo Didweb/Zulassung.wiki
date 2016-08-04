@@ -17,18 +17,21 @@ Estos son los parámetros de configuración. En el archivo están comentadas las
 
 **data_user** : Determina el origen de los datos de los usuarios.
 _Opciones_ :
+
      YAML : Los datos se encuentran en `data/data_users.yaml`. 
      PSQL : Los datos se almacenan en una base de datos PostgreSQL
      MYSQL : Los datos se almacenan en una base de datos MySQL
 ***
 **data_roles** : Determina el origen de los datos de los Roles.
 _Opciones_ :
+
      YAML : Los datos se encuentran en `data/data_roles.yaml`. 
      PSQL : Los datos se almacenan en una base de datos PostgreSQL
      MYSQL : Los datos se almacenan en una base de datos MySQL
 ***
 **reg_users** : Establece los permisos para modificar, eliminar y registrar usuarios y roles.
 _Opciones_ :
+
      ROLE_ADMIN : Solamente los usuarios con rol ROLE_ADMIN, pueden modificar, agregar y eliminar usuarios y roles. 
      NONE : 
      ONLY_REG : 
