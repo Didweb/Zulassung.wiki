@@ -1,18 +1,18 @@
 ## Configuración
 
 Los archivos de configuración se encuentran en `config/config.yaml`.
+```yaml
+data_users: YAML   
+data_roles: YAML    
 
-     data_users: YAML   
-     data_roles: YAML    
+reg_users: NONE   
 
-     reg_users: NONE   
+iduser: AUTO   
 
-     iduser: AUTO   
-
-     pw_encrypt: NONE   
-     pw_min: 3          
-     pw_type: SIMPLE     
-
+pw_encrypt: NONE   
+pw_min: 3          
+pw_type: SIMPLE     
+```
 Estos son los parámetros de configuración. En el archivo están comentadas las opciones y una pequeña descripción.
 
 **data_user** : Determina el origen de los datos de los usuarios.
