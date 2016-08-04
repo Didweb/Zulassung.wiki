@@ -32,6 +32,12 @@ _Opciones_ :
 **reg_users** : Establece los permisos para modificar, eliminar y registrar usuarios y roles.
 _Opciones_ :
 
-     ROLE_ADMIN : Solamente los usuarios con rol ROLE_ADMIN, pueden modificar, agregar y eliminar, tanto usuarios como roles. El resto de roles no pueden crear usuarios. O bien los datos del usuario registrado. Solo ROLE_ADMIN puede modificar los otros usuarios.
+     ROLE_ADMIN : Es el modo más restringuido.
+        - Registrar nueb
      NONE : No existe restricción y todos se pueden modificar los datos.
      VISIT_REG : Con esta opción se mantiene la restricción de ROLE_ADMIN, pero cualquier usuario no registrado se puede registrar y crear un usuario. Se asigna por defecto el ROLE_USER, solamente un ROLE_ADMIN puede cambiar el rol de un usuario. 
+---------------------------------------------------------------------------------------
+|                                |      **ROLE_ADMIN**   |  **NONE**  | **VISIT_REG** |
+ --------------------------------------------------------------------------------------
+| _Registrar Nuevos usuarios_    |   Solo Usuario Admin  |    Todos   |    Todos      |
+
