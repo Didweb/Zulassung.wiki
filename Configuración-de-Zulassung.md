@@ -39,7 +39,7 @@ _Opciones_ :
      NONE : No existe restricción y todos se pueden modificar los datos.
      VISIT_REG : Esta opción tiene las restricciones de ROLE_ADMIN pero está permitido que cualquier usuario pueda registrarse.
 
-### Configuración con reg_users: ROLE_ADMIN
+### Configuración con `reg_users: ROLE_ADMIN`
 
 Situaciones | *user*:ROLE_ADMIN | *user*:Otro
 ---|:---:|:---:
@@ -52,7 +52,7 @@ EditUserName  | OK     | -
 RegUser       | OK     | -
 
 
-### Configuración con reg_users: VISIT_REG
+### Configuración con `reg_users: VISIT_REG`
 
 Situaciones | *user*:ROLE_ADMIN | *user*:Otro
 ---|:---:|:---:
@@ -65,7 +65,7 @@ EditUserName  | OK     | -
 RegUser       | OK     | OK
 
 
-### Configuración con reg_users: NONE
+### Configuración con `reg_users: NONE`
 
 Situaciones | *user*:ROLE_ADMIN | *user*:Otro
 ---|:---:|:---:
@@ -77,10 +77,15 @@ EditUserRole  | OK NoP | OK
 EditUserName  | OK     | OK
 RegUser       | OK     | OK
 
-\* OK = Tiene permisos.
-\* OK NoP : Permisos No en su propio usuario.
-\* - : Sin permisos.
-\* P : Solo en su propio usuario.
+OK = Tiene permisos.
+
+OK NoP : Permisos No en su propio usuario.
+
+\- : Sin permisos.
+
+P : Solo en su propio usuario.
+
+
 La opción más razonable es **VISIT_REG**, debido a que mantiene restricciones de seguridad lógicas y deja registrar nuevos usuarios. **ROLE_ADMIN** es el máximo de restrictiva y **NONE** es lo menos restrictiva posible.
 
 
