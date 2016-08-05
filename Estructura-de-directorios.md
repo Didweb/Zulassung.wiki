@@ -31,4 +31,10 @@
 * _dir_ **test** : Para los archivos de Test.
   * _file_ **\__init__.py** : Archivo de creación de módulo. 
   * _file_ **test_data_users.yaml** : Datos de usuarios para la pruebas.
-  * _file_ **test_zulassung.py** : Test de los métodos alojados en zulassung.py .
+  * _file_ **test_data_users_md5.yaml** : Datos de usuarios para la pruebas.
+  * _file_ **test_Check_Id_Role_LoginOut_Init.py** : Test de los métodos CheckIdUser, CheckRoleUser, LoginOut y init.
+  * _file_ **test_DeleteUser.py** : Test para el método DeleteUser.
+  * _file_ **test_EditUserName.py** : Test para el método EditUserName.
+  * _file_ **test_EditUserRole.py** : Test para el método EditUserRole.
+  * _file_ **test_LoginUserr.py** : Test para el método LoginUser.
+  * _file_ **test_RegUser.py** : Test para el método RegUser.
