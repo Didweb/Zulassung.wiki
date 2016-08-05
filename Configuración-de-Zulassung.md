@@ -51,3 +51,35 @@ _Consultar Rol y Nombre_ | user ADMIN: **Todos** / Resto **el Propio** | user AD
 _LogIn y LogOut_ | Todos los usuarios | Todos los usuarios | Todos los usuarios | 
 
 La opción más razonable es **VISIT_REG**, debido a que mantiene restricciones de seguridad lógicas y deja registrar nuevos usuarios. **ROLE_ADMIN** es el máximo de restrictiva y **NONE** es lo menos restrictiva posible.
+
+
+***
+**iduser** : Establece como anotar los ids de usuario.
+
+_Opciones_ :
+
+     AUTO : Se crean de forma Autoincrement en el propio módulo.
+     NONE : No se asigna ningún número queda como defecto el valor 0 para todos.
+     IN_BBDD : Es la base de datos la encargada de gestionar la numeración de los ids.
+***
+**pw_encrypt** : Configura la forma de encriptar el password.
+
+_Opciones_ :
+
+     NONE : La almacena sin encriptar.
+     MD5 : Encriptación mediante hash MD5.
+***
+**pw_min** : El mínimo de caracteres permitidos en el password.
+
+_Opciones_ :
+
+     Se ha de colocar un número entero.
+***
+**pw_type** : Configura la forma de encriptar el password.
+
+_Opciones_ :
+
+     SIMPLE : No ejerce ningún control sobre el tipo de caracteres.
+     ALFA_NUM : Obligatorios letras y números.
+     ALFA_NUM_SYMBOL: Obligatorios letras, números y caracteres especiales (!&$#@?)
+     CAPS_ALFA_NUM_SYMBOL: Obligatorios letras, números, caracteres especiales (!&$#@?) y alguna mayúscula
