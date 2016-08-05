@@ -39,16 +39,18 @@ _Opciones_ :
      NONE : No existe restricción y todos se pueden modificar los datos.
      VISIT_REG : Esta opción tiene las restricciones de ROLE_ADMIN pero está permitido que cualquier usuario pueda registrarse.
 
+### Configuración con reg_users: ROLE_ADMIN
 
+Situaciones | *user*:ROLE_ADMIN | *user*:Otro
+---|:---:|:---:
+LoginUser     | OK     | OK
+CheckRoleUser | OK     | -
+CheckIdUser   | OK     | -
+DeleteUser    | OK NoP | P
+EditUserRole  | OK NoP | -
+EditUserName  | OK     | -
+RegUser       | OK     | -
 
-Situaciones / Permisos |  **ROLE_ADMIN** | **NONE** | **VISIT_REG**
----|---|---|---
-_Registrar Nuevos usuarios_ | User ADMIN: **Sí** / Resto: **No** | User ADMIN: **Sí** / Resto: **Sí** |  User ADMIN: **Sí** / Resto: **Sí** |
-_Modificar Rol_ | User ADMIN: **Sí** / Resto: **No** | User ADMIN: **Sí** / Resto: **No** | User ADMIN: **Sí** / Resto: **No** |
-_Modificar Nombre_ | User ADMIN: **Todos** / Resto: **El Propio** | User ADMIN: **Todos** / Resto: **Todos** | User ADMIN: **Todos** / Resto: **El Propio** |
-_Eliminar Usuarios_ | User ADMIN: **Todos, el propio No** / Resto: **El Propio, otros No** | User ADMIN: **Todos, el propio No** / Resto: **Todos** | User ADMIN: **Todos, el propio No** / Resto: **El Propio, otros No** 
-_Consultar Rol y Nombre_ | user ADMIN: **Todos** / Resto **el Propio** | user ADMIN: **Todos** / Resto **Todos** | user ADMIN: **Todos** / Resto **el Propio**
-_LogIn y LogOut_ | Todos los usuarios | Todos los usuarios | Todos los usuarios | 
 
 La opción más razonable es **VISIT_REG**, debido a que mantiene restricciones de seguridad lógicas y deja registrar nuevos usuarios. **ROLE_ADMIN** es el máximo de restrictiva y **NONE** es lo menos restrictiva posible.
 
