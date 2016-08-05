@@ -52,6 +52,35 @@ EditUserName  | OK     | -
 RegUser       | OK     | -
 
 
+### Configuración con reg_users: VISIT_REG
+
+Situaciones | *user*:ROLE_ADMIN | *user*:Otro
+---|:---:|:---:
+LoginUser     | OK     | OK
+CheckRoleUser | OK     | -
+CheckIdUser   | OK     | -
+DeleteUser    | OK NoP | P
+EditUserRole  | OK NoP | -
+EditUserName  | OK     | -
+RegUser       | OK     | OK
+
+
+### Configuración con reg_users: NONE
+
+Situaciones | *user*:ROLE_ADMIN | *user*:Otro
+---|:---:|:---:
+LoginUser     | OK     | OK
+CheckRoleUser | OK     | OK
+CheckIdUser   | OK     | OK
+DeleteUser    | OK NoP | OK
+EditUserRole  | OK NoP | OK
+EditUserName  | OK     | OK
+RegUser       | OK     | OK
+
+\* OK = Tiene permisos.
+\* OK NoP : Permisos No en su propio usuario.
+\* - : Sin permisos.
+\* P : Solo en su propio usuario.
 La opción más razonable es **VISIT_REG**, debido a que mantiene restricciones de seguridad lógicas y deja registrar nuevos usuarios. **ROLE_ADMIN** es el máximo de restrictiva y **NONE** es lo menos restrictiva posible.
 
 
