@@ -81,5 +81,5 @@ _Opciones_ :
 
      SIMPLE : No ejerce ningún control sobre el tipo de caracteres.
      ALFA_NUM : Obligatorios letras y números.
-     ALFA_NUM_SYMBOL: Obligatorios letras, números y caracteres especiales (!&$#@?)
-     CAPS_ALFA_NUM_SYMBOL: Obligatorios letras, números, caracteres especiales (!&$#@?) y alguna mayúscula
+     ALFA_NUM_SYMBOL: Obligatorios letras, números y caracteres especiales _!&$#@?_
+     CAPS_ALFA_NUM_SYMBOL: Obligatorios letras, números, caracteres especiales _!&$#@?_ y alguna mayúscula.
